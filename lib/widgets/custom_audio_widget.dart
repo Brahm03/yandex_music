@@ -25,7 +25,6 @@ class _CustomAudioWidgetState extends State<CustomAudioWidget> {
   Source? source; // * audio
   Duration hozirgivaxt = Duration(seconds: 0);
   Duration ummiyVaxt = Duration(seconds: 0);
-  StreamSubscription? _streamSubscription;
 
   List<Map> tasklar = [
     {
