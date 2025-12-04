@@ -1,0 +1,20 @@
+{
+    "audios": [
+        {
+            "link": "https://s3.amazonaws.com/scifri-episodes/scifri20181123-episode.mp3",
+            "title": "A Salute To Head-Scratching Science",
+            "album": "Science Friday",
+            "artist": "Science Friday and WNYC Studios",
+            "duration": 5739820,
+            "artUri": "https://media.wnyc.org/i/1400/1400/l/80/1/ScienceFriday_WNYCStudios_1400.jpg"
+        },
+        {
+            "link": "https://692ac5ca7a80e.xvest1.ru/music/End_of_Beginning_Djo.mp3",
+            "title": "End of begining",
+            "album": "Djo",
+            "artist": "Djo",
+            "duration": 159000,
+            "artUri": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDaVOhTdPd3iXafIUZ4sG5PmqSJC8653OgHQ&s"
+        }
+    ]
+}

@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:audioplayers/audioplayers.dart';
+import 'package:chewie_audio/chewie_audio.dart';
 import 'package:flutter/material.dart';
 
 class CustomAudioWidget extends StatefulWidget {
@@ -22,16 +23,13 @@ class CustomAudioWidget extends StatefulWidget {
 
 class _CustomAudioWidgetState extends State<CustomAudioWidget> {
   late AudioPlayer _audioPlayer;
+  late ChewieAudioController chewieAudioController;
   Source? source; // * audio
   Duration hozirgivaxt = Duration(seconds: 0);
   Duration ummiyVaxt = Duration(seconds: 0);
 
   List<Map> tasklar = [
-    {
-      "name" : "Coding",
-      "time" : "27 nayabr",
-      "isDone" : true,
-    }
+    {"name": "Coding", "time": "27 nayabr", "isDone": true},
   ];
 
   @override

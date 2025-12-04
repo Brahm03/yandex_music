@@ -7,14 +7,18 @@ environment:
   sdk: ^3.7.0-323.0.dev
 
 dependencies:
+  audio_service: ^0.18.18
   audioplayers: ^6.5.1
   bloc: ^9.1.0
   chewie: ^1.11.3
+  chewie_audio: ^1.5.0
   connectivity_plus: ^7.0.0
   file_picker: ^10.3.7
   flutter:
     sdk: flutter
   flutter_bloc: ^9.1.1
+  flutter_gen: ^5.12.0
+  just_audio: ^0.10.5
   shimmer: ^3.0.0
   video_player: ^2.10.0
   
@@ -23,6 +27,8 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
+  flutter_gen_runner: ^5.12.0
+  build_runner: ^2.4.15
 
 flutter:
   uses-material-design: true
